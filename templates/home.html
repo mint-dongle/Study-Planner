@@ -4,7 +4,7 @@
 <head> 
     <meta charset="UTF-8"> 
     <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
-    <title>Document</title> 
+    <title>Study Planner</title> 
  
     <style> 
         * { 
@@ -148,7 +148,8 @@
             box-shadow: 0 8px 25px rgba(15, 23, 42, 0.08);
         }
 
-        .add-task-btn { 
+        .tasks-container .add-task-btn { 
+            color:#fff;
             background: linear-gradient(135deg, #5b55c7, #4238b8); 
             color: white; 
             border: none; 
@@ -177,6 +178,20 @@
             border-left: 6px solid #4f46e5;
             box-shadow: 0 8px 25px rgba(15, 23, 42, 0.08);
         }
+    
+        .task.overdue { border-left-color:#dc2626; }
+        .task.completed { opacity:.65; }
+        .task.completed h3 { text-decoration:line-through; }
+        .badge { display:inline-block; padding:3px 10px; border-radius:999px; font-size:12px; font-weight:700; }
+        .badge-overdue { background:#fee2e2; color:#b91c1c; }
+        .badge-done { background:#dcfce7; color:#15803d; }
+        .badge-pending { background:#fff7ed; color:#c2410c; }
+        .actions { display:flex; gap:8px; flex-wrap:wrap; margin-top:18px; align-items:center; }
+        .actions a, .actions button { margin:0; }
+        .actions form { display:inline; }
+        .actions button { padding:9px 18px; border:none; border-radius:8px; font:inherit; font-size:14px; font-weight:600; cursor:pointer; }
+        .btn-complete { background:#dcfce7; color:#15803d; }
+        .btn-delete { background:#fee2e2; color:#b91c1c; }
     </style> 
 </head> 
 
@@ -191,32 +206,34 @@
             + Add Task
         </a>
 
-        {% for task in tasks %} 
-
-            <div class="task"> 
-
-                <h3>{{task.title}}</h3> 
- 
-                <p>Subject : {{task.subject}}</p> 
-                <p>Deadline: {{task.deadline}}</p> 
- 
-                {% if task.completed %} 
-                    <p>The task is already completed</p> 
-                 
-                {% else %} 
-                    <p>The task is still pending...</p> 
-                {% endif %} 
-                 
-                <a href="{% url 'edit_task' task.id %}">Edit</a> 
-                <a href="{% url 'complete_task' task.id %}">Complete</a> 
-                <a href="{% url 'delete_task' task.id %}">Delete</a> 
-
+        {% for task in tasks %}
+            <div class="task{% if task.is_overdue %} overdue{% endif %}{% if task.completed %} completed{% endif %}">
+                <h3>{{ task.title }}</h3>
+                <p>Subject: {{ task.subject }}</p>
+                <p>Deadline: {{ task.deadline }}</p>
+                {% if task.completed %}
+                    <span class="badge badge-done">Completed</span>
+                {% elif task.is_overdue %}
+                    <span class="badge badge-overdue">Overdue</span>
+                {% else %}
+                    <span class="badge badge-pending">Pending</span>
+                {% endif %}
+                <div class="actions">
+                    <a href="{% url 'edit_task' task.id %}">Edit</a>
+                    {% if not task.completed %}
+                    <form method="post" action="{% url 'complete_task' task.id %}">
+                        {% csrf_token %}
+                        <button type="submit" class="btn-complete">Complete</button>
+                    </form>
+                    {% endif %}
+                    <form method="post" action="{% url 'delete_task' task.id %}">
+                        {% csrf_token %}
+                        <button type="submit" class="btn-delete">Delete</button>
+                    </form>
+                </div>
             </div>
-
-        {% empty %} 
-
-            <p>No tasks found</p>
-
+        {% empty %}
+            <p>No tasks yet. Add your first task above.</p>
         {% endfor %}
 
     </div>
