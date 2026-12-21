@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Add Task · Study Planner</title>
 
     <style>
         * {
@@ -126,6 +126,8 @@
                 width: 100%;
             }
         }
+    
+        .errorlist { color:#b91c1c; margin:0 0 12px; padding-left:18px; font-size:14px; }
     </style>
 </head>
 <body>
@@ -133,22 +135,16 @@
 
     <form method="POST">
         {% csrf_token %}
-        <label>Task:</label>
-        <input type="text" name="title" required>
-        <br>
-
-        <label>Subject:</label>
-        <input type="text" name="subject" required>
-        <br>
-
-        <label>Deadline:</label>
-        <input type="date" name="deadline" required>
-        <br>
-
+        {{ form.non_field_errors }}
+        <label for="{{ form.title.id_for_label }}">Task:</label>
+        {{ form.title }}{{ form.title.errors }}
+        <label for="{{ form.subject.id_for_label }}">Subject:</label>
+        {{ form.subject }}{{ form.subject.errors }}
+        <label for="{{ form.deadline.id_for_label }}">Deadline:</label>
+        {{ form.deadline }}{{ form.deadline.errors }}
         <button type="submit">Add Task</button>
-
     </form>
     <br>
-    <a href="">Go back to home</a>
+    <a href="{% url 'home' %}">Go back to home</a>
 </body>
 </html>

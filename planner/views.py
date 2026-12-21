@@ -1,42 +1,49 @@
-from django.shortcuts import render, redirect, get_object_or_404
+from django.shortcuts import get_object_or_404, redirect, render
+from django.views.decorators.http import require_POST
+
+from .forms import TaskForm
 from .models import Task
-# Create your views here.
+
 
 def home(request):
-    tasks = Task.objects.all() #This helps to fetch all the data from the database
-    return render(request, 'home.html',{"tasks": tasks}) #This will render the data to the home.html file (calling of web page)
+    """List tasks: pending first, ordered by deadline (see Task.Meta)."""
+    tasks = Task.objects.all()
+    return render(request, "home.html", {"tasks": tasks})
+
 
 def add_task(request):
-    if request.method == 'POST':
-        title = request.POST['title']
-        subject = request.POST['subject']
-        deadline = request.POST['deadline']
+    if request.method == "POST":
+        form = TaskForm(request.POST)
+        if form.is_valid():
+            form.save()
+            return redirect("home")
+    else:
+        form = TaskForm()
+    return render(request, "add_task.html", {"form": form})
 
-        Task.objects.create(
-            title=title, 
-            subject=subject, 
-            deadline=deadline
-        )
-        return redirect('home') #This will redirect to the home page after adding a task
-    return render(request, 'add_task.html') #This will render the add_task.html file (calling of web page)
-
-def complete_task(request, id):
-    task = get_object_or_404(Task, id=id)
-    task.completed = True
-    task.save()
-    return redirect('home')
-
-def delete_task(request, id):
-    task = get_object_or_404(Task, id=id)
-    task.delete()
-    return redirect('home')
 
 def edit_task(request, id):
     task = get_object_or_404(Task, id=id)
-    if request.method == 'POST':
-        task.title = request.POST['title']
-        task.subject = request.POST['subject']
-        task.deadline = request.POST['deadline']
-        task.save()
-        return redirect('home')
-    return render(request, 'edit_task.html', {'task': task})
+    if request.method == "POST":
+        form = TaskForm(request.POST, instance=task)
+        if form.is_valid():
+            form.save()
+            return redirect("home")
+    else:
+        form = TaskForm(instance=task)
+    return render(request, "edit_task.html", {"form": form, "task": task})
+
+
+@require_POST
+def complete_task(request, id):
+    task = get_object_or_404(Task, id=id)
+    task.completed = True
+    task.save(update_fields=["completed"])
+    return redirect("home")
+
+
+@require_POST
+def delete_task(request, id):
+    task = get_object_or_404(Task, id=id)
+    task.delete()
+    return redirect("home")
