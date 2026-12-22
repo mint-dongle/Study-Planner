@@ -1,0 +1,74 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Break!! Cafe & Restro, Talcher</title><meta name="description" content="Break!! Cafe & Restro, Talcher — demo website concept"><link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet"><style>
+*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth}
+:root{--cream:#fff1dc;--paper:#fff8ec;--terra:#c7501f;--burnt:#e06a1f;--brown:#2b160c;--gold:#f2b33d}
+body{font-family:'Space Grotesk',sans-serif;background:var(--cream);color:var(--brown);line-height:1.55;overflow-x:hidden}
+.wrap{max-width:1180px;margin:auto;padding:0 6vw}
+header{position:fixed;inset:0 0 auto;z-index:40;display:flex;justify-content:space-between;align-items:center;padding:16px 6vw;background:#fff1dcd9;backdrop-filter:blur(12px);border-bottom:2px solid var(--brown)}
+.logo{font-family:'Archivo Black','Arial Black',sans-serif,'Arial Black',sans-serif;font-size:1.5rem;letter-spacing:-.02em}.logo b{color:var(--terra)}
+nav{display:flex;gap:24px;font-weight:700;text-transform:uppercase;font-size:.78rem;letter-spacing:.12em}nav a{color:inherit;text-decoration:none}
+.btn{display:inline-block;padding:15px 28px;border:2px solid var(--brown);border-radius:999px;font-weight:700;text-decoration:none;text-transform:uppercase;letter-spacing:.06em;font-size:.85rem;box-shadow:5px 5px 0 var(--brown);transition:.2s;background:var(--paper);color:var(--brown)}
+.btn:hover{transform:translate(-2px,-2px);box-shadow:8px 8px 0 var(--brown)}
+.btn.hot{background:var(--terra);color:#fff}.btn.gold{background:var(--gold)}
+.hero{min-height:100svh;padding:150px 0 80px;position:relative;background:radial-gradient(circle at 88% 18%,#f2b33d66 0 130px,transparent 131px),radial-gradient(circle at 6% 82%,#c7501f33 0 180px,transparent 181px),var(--cream)}
+.kick{display:inline-block;background:var(--brown);color:var(--gold);padding:8px 18px;border-radius:999px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;font-size:.72rem;transform:rotate(-2deg)}
+h1{font-family:'Archivo Black','Arial Black',sans-serif,'Arial Black',sans-serif;font-size:clamp(3.4rem,11vw,8.5rem);line-height:.92;letter-spacing:-.03em;text-transform:uppercase;margin:.25em 0}
+h1 .out{color:transparent;-webkit-text-stroke:3px var(--terra)}h1 .hot{color:var(--terra)}
+.lede{font-size:clamp(1.05rem,2.4vw,1.35rem);max-width:34rem;font-weight:500}
+.pills{display:flex;flex-wrap:wrap;gap:12px;margin:32px 0}.pills span{background:#fff;border:2px solid var(--brown);border-radius:999px;padding:9px 18px;font-weight:700;box-shadow:3px 3px 0 var(--brown)}
+.pills span:nth-child(odd){transform:rotate(-1.5deg)}.pills span:nth-child(even){transform:rotate(1.5deg)}
+.cta{display:flex;gap:16px;flex-wrap:wrap}
+.sticker{position:absolute;right:7vw;top:24%;width:170px;height:170px;background:var(--gold);border:2px solid var(--brown);border-radius:50%;display:grid;place-items:center;text-align:center;font-family:'Archivo Black','Arial Black',sans-serif,'Arial Black',sans-serif;transform:rotate(10deg);box-shadow:6px 6px 0 var(--brown);padding:20px;line-height:1.15}
+.strip{background:var(--terra);color:#fff;padding:16px 0;overflow:hidden;white-space:nowrap;font-family:'Archivo Black','Arial Black',sans-serif,'Arial Black',sans-serif;text-transform:uppercase;font-size:1.2rem;border-block:2px solid var(--brown)}
+.strip div{display:inline-block;animation:s 22s linear infinite}@keyframes s{to{transform:translateX(-50%)}}
+section{padding:100px 0}h2{font-family:'Archivo Black','Arial Black',sans-serif,'Arial Black',sans-serif;font-size:clamp(2.4rem,6.5vw,4.6rem);text-transform:uppercase;line-height:.95;letter-spacing:-.02em}
+h2 em{color:var(--terra);font-style:normal}.sub{max-width:38rem;margin-top:16px;font-size:1.08rem}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:24px;margin-top:52px}
+.card{background:var(--paper);border:2px solid var(--brown);border-radius:24px;padding:34px 28px;box-shadow:7px 7px 0 var(--brown);transition:.25s}
+.card:hover{transform:translateY(-6px) rotate(-.5deg);box-shadow:11px 11px 0 var(--terra)}
+.card .ic{font-size:2.2rem}.card h3{font-family:'Archivo Black','Arial Black',sans-serif,'Arial Black',sans-serif;font-size:1.45rem;text-transform:uppercase;margin:.4em 0 .3em}
+.party{background:var(--brown);color:var(--cream)}.party h2 em{color:var(--gold)}.party .sub{color:#f7dcc0}
+.party .card{background:#3a2012;color:var(--cream);border-color:var(--gold);box-shadow:7px 7px 0 var(--terra)}
+.menu{background:#fff;border:2px solid var(--brown);border-radius:28px;box-shadow:9px 9px 0 var(--gold);padding:clamp(28px,6vw,52px);max-width:820px;margin:52px auto 0}
+.menu ul{list-style:none}.menu li{display:flex;justify-content:space-between;gap:16px;padding:16px 0;border-bottom:2px dashed #c7501f44;font-weight:600}
+.menu li b{font-family:'Archivo Black','Arial Black',sans-serif,'Arial Black',sans-serif;text-transform:uppercase}.sample{text-align:center;font-weight:700;color:var(--terra);text-transform:uppercase;letter-spacing:.1em;font-size:.8rem;margin-bottom:14px}
+footer{background:var(--terra);color:#fff;text-align:center;padding:90px 6vw 140px;border-top:2px solid var(--brown)}
+footer h2{color:#fff}footer p{margin:16px auto 30px;max-width:34rem}
+.bar{display:none}.rv{opacity:0;transform:translateY(26px);transition:.7s}.rv.in{opacity:1;transform:none}
+@media(max-width:760px){nav{display:none}.sticker{display:none}.hero{padding-top:120px}
+.bar{display:flex;position:fixed;left:14px;right:14px;bottom:14px;z-index:50;gap:10px}
+.bar a{flex:1;text-align:center;padding:16px;border:2px solid var(--brown);border-radius:999px;font-weight:700;text-decoration:none;box-shadow:4px 4px 0 var(--brown)}
+.bar a:first-child{background:var(--terra);color:#fff}.bar a:last-child{background:var(--gold);color:var(--brown)}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
+</style></head><body>
+<header><div class="logo">BREAK<b>!!</b></div><nav><a href="#eat">Eat</a><a href="#party">Celebrate</a><a href="#menu">Menu</a><a href="#visit">Visit</a></nav><a class="btn hot" href="tel:+918984099592">Book a table</a></header>
+<div class="hero"><div class="wrap"><span class="kick">Talcher · Café &amp; Restro</span>
+<h1>Take a<br><span class="out">break,</span><br><span class="hot">big time.</span></h1>
+<p class="lede">North Indian, Chinese, pizza, burgers, rolls and biryani at I.T.I. Chhak — everyday cravings and full-blown birthday celebrations, under one roof.</p>
+<div class="pills"><span>★ 4.2 on Zomato</span><span>₹200 for one</span><span>Mon–Sat 11–10</span><span>Sun till 10:30 PM</span></div>
+<div class="cta"><a class="btn hot" href="https://wa.me/918984099592">WhatsApp booking</a><a class="btn" href="#menu">See the menu ↓</a></div>
+</div><div class="sticker">BIRTHDAYS<br>CELEBRATED<br>HERE 🎉</div></div>
+<div class="strip"><div>Biryani ✦ Pizza ✦ Burgers ✦ Rolls ✦ Chinese ✦ North Indian ✦ Birthdays ✦ Biryani ✦ Pizza ✦ Burgers ✦ Rolls ✦ Chinese ✦ North Indian ✦ Birthdays ✦&nbsp;</div></div>
+<section id="eat"><div class="wrap rv"><h2>Come hungry.<br><em>Leave happy.</em></h2><p class="sub">A proper restro menu for Talcher — family dinners, friend-group feasts and everything in between.</p>
+<div class="grid">
+<div class="card"><div class="ic">🍛</div><h3>North Indian &amp; Biryani</h3><p>Hearty curries and biryani for the table that orders everything.</p></div>
+<div class="card"><div class="ic">🍕</div><h3>Pizza &amp; Burgers</h3><p>The crowd-pleasers, hot and loaded, for every age group.</p></div>
+<div class="card"><div class="ic">🥡</div><h3>Chinese &amp; Rolls</h3><p>Wok-tossed favourites and rolls for quick, tasty breaks.</p></div>
+</div></div></section>
+<section class="party" id="party"><div class="wrap rv"><h2>Your day.<br><em>Our party.</em></h2><p class="sub">Birthdays and celebrations are our thing — book the space, bring your people, we handle the food and the vibe.</p>
+<div class="grid">
+<div class="card"><div class="ic">🎂</div><h3>Birthday bookings</h3><p>Reserve ahead on WhatsApp and walk into your celebration.</p></div>
+<div class="card"><div class="ic">👨‍👩‍👧</div><h3>Family get-togethers</h3><p>Room for the whole gang, menu for every taste.</p></div>
+<div class="card"><div class="ic">📸</div><h3>@break.thecafe</h3><p>See the latest celebrations on Instagram &amp; Facebook.</p></div>
+</div></div></section>
+<section id="menu"><div class="wrap rv"><h2 style="text-align:center">The <em>menu</em></h2>
+<div class="menu"><p class="sample">Sample menu — final items &amp; prices to be added</p><ul>
+<li><b>Biryani</b><span>₹ —</span></li><li><b>Pizza</b><span>₹ —</span></li><li><b>Burgers</b><span>₹ —</span></li>
+<li><b>Rolls</b><span>₹ —</span></li><li><b>Chinese</b><span>₹ —</span></li><li><b>North Indian</b><span>₹ —</span></li></ul></div></div></section>
+<section id="visit" style="padding-top:0"><div class="wrap rv"><div class="grid">
+<div class="card"><div class="ic">📍</div><h3>Find us</h3><p>I.T.I. Chhak, Talcher, Odisha 759100</p></div>
+<div class="card"><div class="ic">🕚</div><h3>Hours</h3><p>Mon–Sat 11 AM–10 PM<br>Sunday till 10:30 PM</p></div>
+<div class="card"><div class="ic">📞</div><h3>Book</h3><p>89840 99592 (bookings)<br>94383 34239</p></div>
+</div></div></section>
+<footer><h2>Ready for<br>a break?</h2><p>Call or WhatsApp to book your table or birthday at Break!! Cafe &amp; Restro, Talcher.</p><a class="btn gold" href="https://wa.me/918984099592">Book on WhatsApp</a></footer>
+<div class="bar"><a href="tel:+918984099592">Call</a><a href="https://wa.me/918984099592">WhatsApp</a></div>
+<script>const io=new IntersectionObserver(e=>e.forEach(x=>x.isIntersecting&&x.target.classList.add('in')),{threshold:.12});document.querySelectorAll('.rv').forEach(el=>io.observe(el))</script></body></html>

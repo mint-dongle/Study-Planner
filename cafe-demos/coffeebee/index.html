@@ -1,0 +1,80 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Coffeebee, Angul</title><meta name="description" content="Coffeebee, Angul — demo website concept"><link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@500;600;700&family=Nunito:wght@600;700;800&display=swap" rel="stylesheet"><style>
+*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth}
+:root{--cream:#f8f4e9;--sage:#7d8c6f;--olive:#4c5b43;--deep:#2f3a2a;--honey:#e3a72f;--soft:#eef0e4}
+body{font-family:'Nunito',sans-serif;background:var(--cream);color:var(--deep);line-height:1.6;overflow-x:hidden}
+.wrap{max-width:1080px;margin:auto;padding:0 6vw}
+header{position:fixed;top:14px;left:50%;transform:translateX(-50%);z-index:40;width:min(94vw,1080px);display:flex;justify-content:space-between;align-items:center;padding:12px 22px;background:#fffffff2;border-radius:999px;box-shadow:0 12px 34px #4c5b4322}
+.logo{font-family:'Quicksand','Nunito',sans-serif,'Nunito',sans-serif;font-weight:700;font-size:1.35rem;color:var(--olive)}.logo b{color:var(--honey)}
+nav{display:flex;gap:22px;font-weight:700;font-size:.9rem}nav a{color:inherit;text-decoration:none;opacity:.75}
+.btn{display:inline-block;padding:14px 28px;border-radius:999px;background:var(--olive);color:#fff;text-decoration:none;font-weight:800;transition:.25s;box-shadow:0 10px 24px #4c5b4333}
+.btn:hover{transform:translateY(-2px);background:var(--sage)}.btn.honey{background:var(--honey);color:var(--deep)}
+.btn.ghost{background:#fff;color:var(--olive);box-shadow:inset 0 0 0 2px var(--sage)}
+.hero{min-height:100svh;display:flex;align-items:center;padding:150px 0 90px;position:relative;background:radial-gradient(circle at 90% 12%,#e3a72f55 0 150px,transparent 151px),radial-gradient(circle at 4% 88%,#7d8c6f44 0 190px,transparent 191px),var(--cream)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(260px,.9fr);gap:5vw;align-items:center;width:100%}
+.chip{display:inline-block;background:var(--soft);color:var(--olive);border-radius:999px;padding:8px 18px;font-weight:800;font-size:.82rem}
+h1{font-family:'Quicksand','Nunito',sans-serif,'Nunito',sans-serif;font-size:clamp(3.2rem,9vw,6.4rem);line-height:1.02;letter-spacing:-.02em;margin:.25em 0;color:var(--deep)}
+h1 em{font-style:normal;color:var(--sage)}h1 .h{color:var(--honey)}
+.lede{font-size:clamp(1.05rem,2.4vw,1.28rem);max-width:30rem;color:#5b6a55;font-weight:600}
+.meta{display:flex;flex-wrap:wrap;gap:10px;margin:28px 0}.meta span{background:#fff;border-radius:999px;padding:9px 18px;font-weight:800;font-size:.85rem;box-shadow:0 6px 18px #4c5b4318}
+.cta{display:flex;gap:14px;flex-wrap:wrap}
+.blob{justify-self:end;width:min(100%,390px);aspect-ratio:1;background:linear-gradient(150deg,var(--sage),var(--olive));border-radius:58% 42% 55% 45%/52% 56% 44% 48%;display:grid;place-items:center;box-shadow:0 36px 70px #4c5b4340;position:relative;animation:float 7s ease-in-out infinite}
+@keyframes float{50%{transform:translateY(-14px) rotate(2deg)}}
+.blob .bee{font-size:7.5rem;filter:drop-shadow(0 16px 20px #0003)}
+.blob span{position:absolute;bottom:16%;background:#fff;color:var(--olive);font-weight:800;border-radius:999px;padding:8px 20px}
+.strip{background:var(--honey);color:var(--deep);padding:15px 0;overflow:hidden;white-space:nowrap;font-family:'Quicksand','Nunito',sans-serif,'Nunito',sans-serif;font-weight:700;font-size:1.1rem;border-radius:0}
+.strip div{display:inline-block;animation:s 24s linear infinite}@keyframes s{to{transform:translateX(-50%)}}
+section{padding:100px 0}h2{font-family:'Quicksand','Nunito',sans-serif,'Nunito',sans-serif;font-size:clamp(2.4rem,6vw,4rem);letter-spacing:-.02em;line-height:1.05;text-align:center}
+h2 em{font-style:normal;color:var(--sage)}.sub{text-align:center;max-width:36rem;margin:16px auto 0;color:#5b6a55;font-weight:600}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:22px;margin-top:52px}
+.card{background:#fff;border-radius:32px;padding:36px 30px;box-shadow:0 16px 40px #4c5b4316;transition:.3s;text-align:center}
+.card:hover{transform:translateY(-7px) rotate(-.6deg)}
+.card .ic{width:74px;height:74px;margin:auto;display:grid;place-items:center;font-size:2rem;background:var(--soft);border-radius:26px}
+.card h3{font-family:'Quicksand','Nunito',sans-serif,'Nunito',sans-serif;font-size:1.45rem;margin:.5em 0 .3em;color:var(--olive)}.card p{color:#5b6a55;font-weight:600}
+.ig{background:var(--olive);color:#fff;border-radius:44px;padding:clamp(36px,7vw,64px);text-align:center}
+.ig h2{color:#fff}.ig p{color:#dfe6d4;font-weight:600;margin:14px auto 28px;max-width:32rem}
+.tiles{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:36px}
+.tiles div{aspect-ratio:1;border-radius:24px;display:grid;place-items:center;font-size:2.4rem}
+.tiles div:nth-child(1){background:linear-gradient(140deg,#e3a72f,#c7501f)}.tiles div:nth-child(2){background:linear-gradient(140deg,#a8b89a,#7d8c6f)}
+.tiles div:nth-child(3){background:linear-gradient(140deg,#f2d492,#e3a72f)}.tiles div:nth-child(4){background:linear-gradient(140deg,#5b6a55,#2f3a2a)}
+.menu{max-width:720px;margin:52px auto 0;background:#fff;border-radius:36px;padding:clamp(28px,6vw,50px);box-shadow:0 20px 50px #4c5b4318}
+.menu ul{list-style:none}.menu li{display:flex;justify-content:space-between;padding:16px 6px;border-bottom:2px dotted #7d8c6f44;font-weight:800}
+.menu li span:last-child{color:var(--honey)}.sample{text-align:center;color:var(--sage);font-weight:800;font-size:.85rem;text-transform:uppercase;letter-spacing:.1em;margin-bottom:12px}
+footer{background:var(--deep);color:#e8edde;text-align:center;padding:84px 6vw 140px;border-radius:44px 44px 0 0}
+footer h2{color:#fff}footer p{margin:14px auto 28px;font-weight:600;color:#c4cfb6}
+.bar{display:none}.rv{opacity:0;transform:translateY(26px);transition:.7s}.rv.in{opacity:1;transform:none}
+@media(max-width:820px){nav{display:none}.hero .wrap{grid-template-columns:1fr}.blob{justify-self:center;width:min(76vw,320px)}.tiles{grid-template-columns:repeat(2,1fr)}
+.bar{display:flex;position:fixed;left:14px;right:14px;bottom:14px;z-index:50;gap:10px}
+.bar a{flex:1;text-align:center;padding:16px;border-radius:999px;font-weight:800;text-decoration:none;box-shadow:0 14px 30px #2f3a2a33}
+.bar a:first-child{background:var(--honey);color:var(--deep)}.bar a:last-child{background:var(--olive);color:#fff}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
+</style></head><body>
+<header><div class="logo">coffee<b>bee</b> 🐝</div><nav><a href="#vibe">Vibe</a><a href="#menu">Menu</a><a href="#visit">Visit</a></nav><a class="btn honey" href="https://instagram.com/coffeebee.o">Instagram</a></header>
+<div class="hero"><div class="wrap"><div><span class="chip">📍 Opp. DIC Office, Angul</span>
+<h1>Your daily <em>buzz,</em><br><span class="h">brewed fresh.</span></h1>
+<p class="lede">A cosy little coffee stop in the heart of Angul — good brews, easy vibes, and a feed worth following.</p>
+<div class="meta"><span>🕣 Daily 8:30 AM–9:30 PM</span><span>📸 @coffeebee.o</span></div>
+<div class="cta"><a class="btn" href="https://instagram.com/coffeebee.o">Follow on Instagram</a><a class="btn ghost" href="#menu">See menu</a></div></div>
+<div class="blob"><div class="bee">🐝</div><span>coffeebee · angul</span></div></div></div>
+<div class="strip"><div>coffee ☕ good vibes 🌿 angul 📍 fresh brews 🐝 coffee ☕ good vibes 🌿 angul 📍 fresh brews 🐝&nbsp;</div></div>
+<section id="vibe"><div class="wrap rv"><h2>Small café,<br><em>big mood.</em></h2><p class="sub">Right opposite the DIC Office — your pause button in the middle of a busy Angul day.</p>
+<div class="grid">
+<div class="card"><div class="ic">☕</div><h3>Fresh brews</h3><p>Coffee made to reset your day, morning to night.</p></div>
+<div class="card"><div class="ic">🌿</div><h3>Easy vibes</h3><p>A calm corner to sit, sip and slow down.</p></div>
+<div class="card"><div class="ic">📸</div><h3>Made for the feed</h3><p>Follow @coffeebee.o for the latest from the counter.</p></div>
+</div></div></section>
+<section style="padding-top:0"><div class="wrap rv"><div class="ig"><h2>@coffeebee.o</h2><p>New brews, café moments and updates — first on Instagram. Come say hi.</p>
+<a class="btn honey" href="https://instagram.com/coffeebee.o">Open Instagram</a>
+<div class="tiles"><div>☕</div><div>🌿</div><div>🍯</div><div>🐝</div></div></div></div></section>
+<section id="menu" style="padding-top:0"><div class="wrap rv"><h2>The <em>menu</em></h2>
+<div class="menu"><p class="sample">Sample menu — final items &amp; prices to be added</p><ul>
+<li><span>☕ Coffee</span><span>₹ —</span></li><li><span>🧋 Cold coffee</span><span>₹ —</span></li>
+<li><span>🍵 Tea</span><span>₹ —</span></li><li><span>🥤 Shakes &amp; coolers</span><span>₹ —</span></li>
+<li><span>🍪 Snacks</span><span>₹ —</span></li></ul></div></div></section>
+<section id="visit" style="padding-top:0"><div class="wrap rv"><div class="grid">
+<div class="card"><div class="ic">📍</div><h3>Find us</h3><p>In front of DIC Office,<br>Angul 759122</p></div>
+<div class="card"><div class="ic">🕣</div><h3>Hours</h3><p>Open daily<br>8:30 AM – 9:30 PM</p></div>
+<div class="card"><div class="ic">💬</div><h3>Say hi</h3><p>DM us on Instagram<br>@coffeebee.o</p></div>
+</div></div></section>
+<footer><h2>Come get your buzz.</h2><p>Coffeebee · Opp. DIC Office, Angul · Daily 8:30 AM–9:30 PM</p><a class="btn honey" href="https://instagram.com/coffeebee.o">Follow @coffeebee.o</a></footer>
+<div class="bar"><a href="https://instagram.com/coffeebee.o">Instagram</a><a href="#visit">Visit us</a></div>
+<script>const io=new IntersectionObserver(e=>e.forEach(x=>x.isIntersecting&&x.target.classList.add('in')),{threshold:.12});document.querySelectorAll('.rv').forEach(el=>io.observe(el))</script></body></html>

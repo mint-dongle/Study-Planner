@@ -1,0 +1,79 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>The Velvet Cup, Angul</title><meta name="description" content="The Velvet Cup, Angul — demo website concept"><link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Jost:wght@300;400;500&display=swap" rel="stylesheet"><style>
+*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth}
+:root{--cream:#f7f0e3;--beige:#e9dcc3;--maroon:#571c24;--wine:#7a2733;--ink:#38251f;--muted:#7d675c;--gold:#b98a4b}
+body{font-family:'Jost',sans-serif;background:var(--cream);color:var(--ink);line-height:1.65;overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.3;z-index:60;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140'%3E%3Cfilter id='n'%3E%3CfeTurbulence baseFrequency='.9' numOctaves='2'/%3E%3CfeColorMatrix values='0 0 0 0 .35 0 0 0 0 .2 0 0 0 0 .15 0 0 0 .05 0'/%3E%3C/filter%3E%3Crect width='140' height='140' filter='url(%23n)'/%3E%3C/svg%3E")}
+h1,h2,h3{font-family:'Cormorant Garamond',Georgia,serif,serif;font-weight:500;line-height:1.05}
+.wrap{max-width:1120px;margin:auto;padding:0 6vw;position:relative}
+header{position:fixed;inset:0 0 auto;z-index:40;display:flex;justify-content:space-between;align-items:center;padding:16px 6vw;background:#f7f0e3e0;backdrop-filter:blur(14px);border-bottom:1px solid #571c2418}
+.logo{font-family:'Cormorant Garamond',Georgia,serif,Georgia,serif;font-size:1.6rem;color:var(--maroon)}.logo small{display:block;font-family:'Jost';font-size:.58rem;letter-spacing:.38em;text-transform:uppercase;color:var(--gold)}
+nav{display:flex;gap:28px;font-size:.78rem;letter-spacing:.18em;text-transform:uppercase}nav a{color:inherit;text-decoration:none;opacity:.75}
+.btn{display:inline-block;padding:14px 30px;border-radius:999px;border:1px solid var(--maroon);text-decoration:none;font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;font-weight:500;transition:.3s;color:var(--maroon)}
+.btn.solid{background:var(--maroon);color:var(--cream)}.btn:hover{transform:translateY(-2px);background:var(--wine);color:var(--cream)}
+.hero{min-height:100svh;display:flex;align-items:center;padding:140px 0 90px;position:relative}
+.hero:before,.hero:after{content:"";position:absolute;top:0;bottom:0;width:9vw;background:repeating-linear-gradient(90deg,#571c24 0 18px,#6d2430 18px 36px,#4a161e 36px 54px);opacity:.92}
+.hero:before{left:0}.hero:after{right:0}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(260px,.85fr);gap:5vw;align-items:center;width:100%}
+.eyebrow{font-size:.72rem;letter-spacing:.4em;text-transform:uppercase;color:var(--gold);display:flex;align-items:center;gap:14px}.eyebrow:before{content:"";width:42px;height:1px;background:var(--gold)}
+h1{font-size:clamp(3.4rem,9vw,7rem);color:var(--maroon);margin:.18em 0 .22em;max-width:9ch}h1 em{font-style:italic;color:var(--wine)}
+.lede{font-size:clamp(1.05rem,2.4vw,1.3rem);max-width:31rem;color:var(--muted);font-weight:300}
+.meta{display:flex;flex-wrap:wrap;gap:10px;margin:30px 0}.meta span{border:1px solid #571c2430;border-radius:999px;padding:7px 16px;font-size:.82rem;background:#fff8}
+.cta{display:flex;gap:14px;flex-wrap:wrap}
+.arch{justify-self:end;width:min(100%,380px);aspect-ratio:.72;border-radius:999px 999px 18px 18px;background:linear-gradient(165deg,var(--wine),var(--maroon) 55%,#3d1219);box-shadow:0 40px 80px #571c2438;position:relative;overflow:hidden}
+.arch:before{content:"";position:absolute;inset:18px;border:1px solid #e9dcc366;border-radius:inherit}
+.arch:after{content:"V";position:absolute;inset:0;display:grid;place-items:center;font-family:'Cormorant Garamond',Georgia,serif,Georgia,serif;font-style:italic;font-size:10rem;color:#e9dcc3}
+.arch span{position:absolute;left:50%;bottom:13%;transform:translateX(-50%);font-size:.62rem;letter-spacing:.42em;color:#e9dcc3b3;text-transform:uppercase;white-space:nowrap}
+.strip{background:var(--maroon);color:var(--beige);padding:18px 0;overflow:hidden;white-space:nowrap;font-family:'Cormorant Garamond',Georgia,serif,Georgia,serif;font-style:italic;font-size:1.25rem}
+.strip div{display:inline-block;animation:s 28s linear infinite}@keyframes s{to{transform:translateX(-50%)}}
+section{padding:110px 0}.kicker{font-size:.7rem;letter-spacing:.38em;text-transform:uppercase;color:var(--gold);text-align:center}
+h2{font-size:clamp(2.6rem,6vw,4.2rem);text-align:center;color:var(--maroon);margin:.25em 0 .4em}h2 em{font-style:italic;color:var(--wine)}
+.orn{display:flex;align-items:center;gap:16px;justify-content:center;margin:26px auto 50px;color:var(--gold)}.orn:before,.orn:after{content:"";width:70px;height:1px;background:linear-gradient(90deg,transparent,#d8c3a5)}.orn:after{background:linear-gradient(90deg,#d8c3a5,transparent)}
+.intro{max-width:44rem;margin:auto;text-align:center;font-size:1.12rem;color:var(--muted);font-weight:300}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:22px;margin-top:56px}
+.card{background:#fffaf0;border:1px solid #571c2414;border-radius:22px;padding:38px 30px;transition:.35s;text-align:center}
+.card:hover{transform:translateY(-6px);box-shadow:0 24px 50px #571c241f}
+.card h3{font-size:1.9rem;color:var(--maroon);margin:.3em 0}.card p{color:var(--muted);font-weight:300}
+.menu-sec{background:linear-gradient(180deg,#f1e6d2,var(--cream));border-block:1px solid #571c2412}
+.menu{max-width:740px;margin:auto;background:#fffaf0;border:1px solid #571c2418;border-radius:26px;padding:clamp(28px,6vw,56px);box-shadow:0 30px 70px #571c2414}
+.menu ul{list-style:none}.menu li{display:flex;align-items:baseline;gap:14px;padding:17px 0;border-bottom:1px solid #571c2410}
+.menu .dish{font-family:'Cormorant Garamond',Georgia,serif,Georgia,serif;font-size:1.5rem}.menu .dots{flex:1;border-bottom:1px dotted #d8c3a5}
+.sample{text-align:center;color:var(--muted);font-style:italic;margin-bottom:20px;font-family:'Cormorant Garamond',Georgia,serif,Georgia,serif;font-size:1.1rem}
+footer{background:var(--maroon);color:var(--beige);text-align:center;padding:90px 6vw 140px}footer h2{color:var(--cream)}footer .btn{margin-top:28px;background:var(--cream);border-color:var(--cream)}
+.bar{display:none}.rv{opacity:0;transform:translateY(26px);transition:.8s}.rv.in{opacity:1;transform:none}
+@media(max-width:820px){nav{display:none}.hero:before,.hero:after{width:14px}.hero .wrap{grid-template-columns:1fr}.arch{justify-self:center;width:min(78vw,320px)}
+.bar{display:flex;position:fixed;left:14px;right:14px;bottom:14px;z-index:50;gap:10px;background:#571c24;border-radius:999px;padding:8px;box-shadow:0 18px 40px #571c2455}
+.bar a{flex:1;text-align:center;padding:13px;border-radius:999px;color:var(--cream);text-decoration:none;letter-spacing:.1em;text-transform:uppercase;font-size:.78rem}
+.bar a:first-child{background:var(--cream);color:var(--maroon)}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
+</style></head><body>
+<header><div class="logo">The Velvet Cup<small>Angul · Est. 2026</small></div><nav><a href="#story">Story</a><a href="#menu">Menu</a><a href="#visit">Visit</a></nav><a class="btn solid" href="tel:+918926236043">Call us</a></header>
+<div class="hero"><div class="wrap"><div><p class="eyebrow">Amalapada · Angul</p>
+<h1>Soft mornings, <em>velvet</em> evenings.</h1>
+<p class="lede">Angul's newest café — pizza, burgers, milkshakes and mocktails served in a space made for lingering.</p>
+<div class="meta"><span>Open daily 8 AM–10 PM</span><span>Since 15 May 2026</span><span>@the_velvetcup</span></div>
+<div class="cta"><a class="btn solid" href="https://wa.me/918926236043">WhatsApp us</a><a class="btn" href="#menu">View menu</a></div></div>
+<div class="arch"><span>The Velvet Cup</span></div></div></div>
+<div class="strip"><div>Pizza ✦ Burgers ✦ Milkshakes ✦ Mocktails ✦ Coffee ✦ Pizza ✦ Burgers ✦ Milkshakes ✦ Mocktails ✦ Coffee ✦&nbsp;</div></div>
+<section id="story"><div class="wrap rv"><p class="kicker">Our story</p><h2>A new cup in <em>Angul</em></h2><div class="orn">✦</div>
+<p class="intro">Opened in May 2026 on Amalapada 6th Lane, The Velvet Cup pairs a comfort-food menu with a calm, premium room — for slow coffees, sweet shakes and evenings that stretch a little longer.</p>
+<div class="grid">
+<div class="card"><h3>Pizza &amp; Burgers</h3><p>Fresh, generous and made to share — or not.</p></div>
+<div class="card"><h3>Milkshakes</h3><p>Thick, cold and unapologetically indulgent.</p></div>
+<div class="card"><h3>Mocktails</h3><p>Bright, fizzy sips for velvet evenings.</p></div>
+</div></div></section>
+<section class="menu-sec" id="menu"><div class="wrap rv"><p class="kicker">Menu</p><h2>From the <em>counter</em></h2><div class="orn">✦</div>
+<div class="menu"><p class="sample">Sample menu — final items &amp; prices to be added</p><ul>
+<li><span class="dish">Pizza</span><span class="dots"></span><span>₹ —</span></li>
+<li><span class="dish">Burger</span><span class="dots"></span><span>₹ —</span></li>
+<li><span class="dish">Milkshake</span><span class="dots"></span><span>₹ —</span></li>
+<li><span class="dish">Mocktail</span><span class="dots"></span><span>₹ —</span></li>
+<li><span class="dish">Coffee</span><span class="dots"></span><span>₹ —</span></li></ul></div></div></section>
+<section id="visit"><div class="wrap rv"><p class="kicker">Visit</p><h2>Find your <em>corner</em></h2><div class="orn">✦</div>
+<div class="grid">
+<div class="card"><h3>Address</h3><p>Amalapada 6th Lane,<br>Angul 759122</p></div>
+<div class="card"><h3>Hours</h3><p>Open daily<br>8 AM – 10 PM</p></div>
+<div class="card"><h3>Contact</h3><p>+91 89262 36043<br>@the_velvetcup</p></div>
+</div></div></section>
+<footer><h2>Your table is waiting.</h2><p>The Velvet Cup · Amalapada, Angul</p><a class="btn" href="https://wa.me/918926236043">Message on WhatsApp</a></footer>
+<div class="bar"><a href="tel:+918926236043">Call</a><a href="https://wa.me/918926236043">WhatsApp</a></div>
+<script>const io=new IntersectionObserver(e=>e.forEach(x=>x.isIntersecting&&x.target.classList.add('in')),{threshold:.12});document.querySelectorAll('.rv').forEach(el=>io.observe(el))</script></body></html>
